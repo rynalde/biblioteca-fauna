@@ -45,4 +45,4 @@ e.fecha()                                                 # malha, cor, arquivos
 
 ## Roblox
 
-A branch [`roblox`](../../tree/roblox) traz a adaptação para o Roblox: medidas em studs, FBX para o Import 3D, malha compacta, esqueleto da onça e animação em Luau.
+Esta é a branch da adaptação para o Roblox. Tudo dela está em [`roblox/`](roblox/README.md).

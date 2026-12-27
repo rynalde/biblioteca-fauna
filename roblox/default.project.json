@@ -1,0 +1,15 @@
+{
+  "name": "fauna",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": { "$path": "src/shared" },
+      "Malhas": { "$path": "malhas" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Cliente": { "$path": "src/client" }
+      }
+    }
+  }
+}
