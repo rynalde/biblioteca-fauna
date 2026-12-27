@@ -46,3 +46,7 @@ e.fecha()                                                 # malha, cor, arquivos
 ## Roblox
 
 Esta é a branch da adaptação para o Roblox. Tudo dela está em [`roblox/`](roblox/README.md).
+
+## Licença
+
+[MIT](LICENSE).
